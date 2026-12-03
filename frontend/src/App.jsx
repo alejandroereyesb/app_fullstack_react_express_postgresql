@@ -24,7 +24,7 @@ function App() {
 
     return (
         <div className="App">
-            <h1>Entries Management</h1>
+            <h1>Gestión de entradas</h1>
             <EntryCreate onEntryCreated={fetchEntries} />
             <EntrySearch entries={entries} onEntryDeleted={fetchEntries} />
         </div>
